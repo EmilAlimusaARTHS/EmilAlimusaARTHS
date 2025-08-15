@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+My name is Emil Alimusa. I am a motivated and eager-to-learn IT professional in training. I started Applied Computer Science and am currently pursuing an associate degree in Programming at Artevelde University of Applied Sciences, where I’m building skills in Java, Python, PHP, MySQL, HTML, CSS, JavaScript and more!
+
 <!--
 **EmilAlimusaARTHS/EmilAlimusaARTHS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
